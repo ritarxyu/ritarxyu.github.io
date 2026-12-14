@@ -76,21 +76,11 @@ nav a.active {
   padding-bottom: 6rem;
 }
 
-#about h1 {
-  font-size: 3rem;
-  margin-bottom: 1rem;
-}
-
 #about p {
   font-size: 1.25rem;
   color: var(--muted);
   margin-bottom: 2rem;
   max-width: 40rem;
-}
-
-.about-text h1 {
-  font-size: 3rem;
-  margin-bottom: 1rem;
 }
 
 .about-text p {
