@@ -152,6 +152,13 @@ footer {
   animation: fadeUp 0.8s ease-out both;
 }
 
+.profile-photo {
+  transition: transform 0.4s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05) rotate(2deg);
+}
 #about p {
   animation-delay: 0.2s;
 }
