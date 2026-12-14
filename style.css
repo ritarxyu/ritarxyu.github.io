@@ -190,3 +190,16 @@ footer {
 #about p {
   animation-delay: 0.2s;
 }
+
+@keyframes write {
+  from { clip-path: inset(-0.3em 100% -0.3em 0); }
+  to   { clip-path: inset(-0.3em 0 -0.3em 0); }
+}
+
+.about-text .signature {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-size: 4.5rem;
+  display: inline-block;
+  animation: write 2.2s ease-in-out 0.3s both;
+}
