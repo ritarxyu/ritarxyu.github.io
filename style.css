@@ -88,6 +88,15 @@ nav a.active {
   max-width: 40rem;
 }
 
+.about-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+}
+
 #hero a,
 .resume-btn {
   display: inline-block;
@@ -139,10 +148,10 @@ nav a.active {
 }
 
 .profile-photo {
-  width: 220px;
-  height: 220px;
+  width: 280px;
+  height: 360px;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 12px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
   transition: transform 0.4s ease;
 }
