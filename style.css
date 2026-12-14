@@ -76,19 +76,20 @@ nav a.active {
   padding-bottom: 6rem;
 }
 
-#hero h1 {
+#about h1 {
   font-size: 3rem;
   margin-bottom: 1rem;
 }
 
-#hero p {
+#about p {
   font-size: 1.25rem;
   color: var(--muted);
   margin-bottom: 2rem;
   max-width: 40rem;
 }
 
-#hero a {
+#hero a,
+.resume-btn {
   display: inline-block;
   background: var(--accent);
   color: #fff;
