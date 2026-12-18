@@ -88,35 +88,82 @@ nav a.active {
   font-weight: 600;
 }
 
-#projects {
-  display: grid;
-  gap: 1.5rem;
+/* ---------- Projects page ---------- */
+.projects-page {
+  padding-top: 4rem;
 }
 
-.project-card {
-  background: var(--card-bg);
-  border-radius: 10px;
-  overflow: hidden;
+.page-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 500;
+  line-height: 1.05;
+  margin: 0.5rem 0 3rem;
   padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line);
 }
 
-.project-card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
+.project-grid {
+  display: grid;
+  gap: 3rem 2rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 600px) {
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 950px) {
+  .project-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------- Tiles ---------- */
+.project-tile {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.tile-letter {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.tile-image {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--card-bg);
   margin-bottom: 1rem;
 }
 
-.project-card h3,
-.project-card p,
-.project-card a {
-  margin-left: 1.25rem;
-  margin-right: 1.25rem;
+.tile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
 }
 
-.project-card p {
+.project-tile:hover .tile-image img {
+  transform: scale(1.05);
+}
+
+.project-tile h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.project-tile p {
+  font-size: 0.85rem;
   color: var(--muted);
-  margin-bottom: 0.75rem;
+}
+
+.project-tile:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 @media (min-width: 700px) {
