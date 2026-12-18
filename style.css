@@ -77,17 +77,6 @@ nav a.active {
   padding-bottom: 6rem;
 }
 
-#about p {
-  font-size: 1.25rem;
-  color: var(--muted);
-  margin-bottom: 2rem;
-  max-width: 40rem;
-}
-
-.about-text p {
-  margin-bottom: 1.5rem;
-}
-
 #hero a,
 .resume-btn {
   display: inline-block;
@@ -130,23 +119,6 @@ nav a.active {
   margin-bottom: 0.75rem;
 }
 
-.about-intro {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1.5rem;
-  text-align: center;
-}
-
-.profile-photo {
-  width: 280px;
-  height: 360px;
-  object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
-  transition: transform 0.4s ease;
-}
-
 @media (min-width: 700px) {
   .about-intro {
     flex-direction: row;
@@ -173,25 +145,143 @@ footer {
   }
 }
 
-#about h2,
-#about p {
-  animation: fadeUp 0.8s ease-out both;
-}
-
-#about p {
-  animation-delay: 0.2s;
-}
-
 @keyframes write {
   from { clip-path: inset(-0.3em 100% -0.3em 0); }
   to   { clip-path: inset(-0.3em 0 -0.3em 0); }
 }
 
-.about-text .signature {
-  font-family: "Great Vibes", cursive;
-  font-weight: 400;
-  font-size: 4.5rem;
-  margin-bottom: 1rem;
-  display: inline-block;
-  animation: write 2.2s ease-in-out 0.3s both;
+/* ---------- About page layout ---------- */
+.about-page {
+  padding-top: 4rem;
 }
+
+.about-grid {
+  display: grid;
+  gap: 3rem;
+}
+
+@media (min-width: 800px) {
+  .about-grid {
+    grid-template-columns: 280px 1fr;
+    gap: 4rem;
+  }
+}
+
+/* ---------- Photo + contact ---------- */
+.profile-photo {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 2px;
+}
+
+.contact-block {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.contact-block p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 0.25rem;
+}
+
+/* ---------- Typography ---------- */
+.label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.about-main h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0.5rem 0 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.lede {
+  font-size: 1.2rem;
+  color: var(--muted);
+  max-width: 34rem;
+  margin-bottom: 1rem;
+}
+
+.signature {
+  display: inline-block;
+  font-family: "Great Vibes", cursive;
+  font-size: 2.5rem;
+  color: var(--text);
+  animation: write 2.2s ease-in-out 0.8s both;
+}
+
+/* ---------- Details columns ---------- */
+.about-details {
+  display: grid;
+  gap: 2rem;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+@media (min-width: 700px) {
+  .about-details {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+.entry-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.entry-sub {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ---------- Resume button (minimal outline) ---------- */
+.about-page .resume-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.25rem;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--text);
+  border-radius: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.about-page .resume-btn:hover {
+  background: var(--text);
+  color: var(--bg);
+}
+
+/* ---------- Entrance animations ---------- */
+.about-side,
+.about-main .label,
+.about-main h1,
+.lede,
+.about-details {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+.about-main h1 { animation-delay: 0.15s; }
+.lede          { animation-delay: 0.3s; }
+.about-details { animation-delay: 0.5s; }
