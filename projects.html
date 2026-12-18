@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects | Your Name</title>
+  <title>Projects | Rita Yu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,20 +18,35 @@
   </header>
 
   <main>
-    <section id="projects">
-      <h2>Projects</h2>
+  <section class="projects-page">
+    <p class="label">Selected Work</p>
+    <h1 class="page-title">/Projects</h1>
 
-      <article class="project-card">
-        <img src="images/project1.jpg" alt="Description of the image">
-        <h3>Project Title</h3>
-        <p>What it is, what problem it solves, your role, tools used.</p>
-        <a href="#">Learn more</a>
-      </article>
+    <div class="project-grid">
 
-      <!-- copy this article block for each additional project -->
+      <a href="projects/halloween-candy-box.html" class="project-tile reveal">
+        <span class="tile-letter">(A)</span>
+        <div class="tile-image">
+          <img src="images/candy-box.jpg" alt="Halloween candy box with a witch figurine">
+        </div>
+        <h3>Halloween Candy Box</h3>
+        <p>Smart electronics project: a box that delivers candy on "trick or treat."</p>
+      </a>
 
-    </section>
-  </main>
+      <a href="projects/prosthetic-foot.html" class="project-tile reveal">
+        <span class="tile-letter">(B)</span>
+        <div class="tile-image">
+          <img src="images/prosthetic-foot.jpg" alt="3D-printed prosthetic foot">
+        </div>
+        <h3>3D-Printed Prosthetic Foot</h3>
+        <p>Design, analysis, and testing of a PLA prosthetic foot.</p>
+      </a>
+
+      <!-- copy a tile block for each additional project, and bump the letter -->
+
+    </div>
+  </section>
+</main>
 
   <footer>
     <p>&copy; 2026 Rita Yu</p>
